@@ -1,0 +1,15 @@
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+
+# Pytest cache
+.pytest_cache/
+
+# Training outputs
+runs/
+
+# Specific directory
+1st one/
